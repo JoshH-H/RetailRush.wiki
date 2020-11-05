@@ -20,7 +20,8 @@ Item 1:
 ### 2.
 Item 2: 
 
-1. Continued planning on the low fidelity and high fidelity prototype
+1. Active development of low fidelity prototype
+2. Continued planning on the high fidelity prototype
 
 ### 3.
 Any Other Business (AOB):

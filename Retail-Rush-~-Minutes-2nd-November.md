@@ -17,3 +17,8 @@ Josh Hall-Hems
 Item 1: 
 1. Active development of high fidelity prototype
 
+
+### 2.
+Any Other Business (AOB):
+1. Prototype planning
+

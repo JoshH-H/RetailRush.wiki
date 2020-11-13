@@ -1,53 +1,67 @@
-Requirements
-List of Requirements
-Please list below your functional and non-functional requirements. You must also prioritise those using the MoSCoW technique. You may refer to the lecture notes for a reminder of the different types of requirements and the above prioritisation technique. 
-Functional Requirements	Priority (MoSCoW)
-User Function	
-1.	The user will be able to navigate the UI with ease. M
-2.	The user will be able to interact with the customers approaching the register. M
-3.	The user will be able to quit the game. M
-4.	The user will be able to pause the game. M
-5.	The user will not be able to move the character. M
-6.	The user will be able to answer customer question with ready answers. M
+**Retail Rush Requirements**
+
+**List of Requirements**
+
+Please list below your functional and non-functional requirements. You must also prioritise those using the MoSCoW technique. You may refer to the lecture notes for a reminder of the different types of requirements and the above prioritisation technique. Functional Requirements.Priority (MoSCoW)
+
+                                                                            User Function	M/S/C/W
+1.	The user will be able to navigate the UI with ease.                                      M
+2.	The user will be able to start the game.                                                 M
+3.	The user will be able to open settings and information.                                  M 
+4.	The user will be able to quit the game.                                                  M
+5.	The user will be able to pause and return the game.                                      M
+6.	The user will be able to quit and return to main menu.                                   M
+7.	The is not able to move their character.                                                 M
+8.	Customers will approach player and launch dialogue.                                      M  
+9.	Player will be able to choose their answer from given options.                           M
+10.	When level (shift) is finished the user will automatically move into progression window. M
+11.	From completion window player will be able to start next level (shift) or stop the game. M		
 	
-Process	M
-1.	Ability to save the game.	W
+Process	
+1.	Ability to save the game.	        W
 2.	Company authentication for the client.	W
-3.	Database for the clients.	W
-Etc.	
+3.	Database for the clients.	        w	
 	
 Security	
 1.	N/A	
 	
 User Interface	
-1.	Main menu needs to have Start, Quit and “How to play”.	M
-2.	Game window needs to have stop and pause buttons.	M
-3.	Dialogue has the answer options. M
-4.	Player can know which character is speaking by the speech bubble. M
-5.	If settings applied in game options can be difficulty, sounds on/off. S
-6.	Next to dialogue player is able to see the countdown clearly.	M
-7.	Game level completed window with progression details.	M
-8.	End of game offers option to continue or exit. M
-9.	Typography and colours??
+1.	Main menu must show options to Quit, Start, Settings and info clearly. M
+2.	Settings will give option to mute and choose difficulty.               C
+3.	User must be able to see the game title clearly (Logo).	               M
+4.	Game window needs to have stop and pause buttons.                      M
+5.	Game needs to display “clock” clearly (Shift ends 17:00).              M
+6.	Customer’s dialogue needs to be clear easy to read.                    M
+7.	User is able to click to choose their answer.                          M
+8.	When mouse hovered over an answer the box will transform to indicate   M
+        that the user can click it.
+9.	Count down timer is visible for the player.	                       M
+10.	When “wrong” or “right” answer chosen customers expression will        M
+        indicate this.	
+13.	Game level completed window with progression details.                  M
+14.	Completion screen will have option to continue or back to main menu.   M	
+15.	Typography and colours must make the game clear and easy to read.      M
+16.	Colours will be matched over all scenes.                               M	
 	
 External Interface	
 1.	N/A	
 
-Non-Functional Requirements	Priority (MoSCoW)
+Non-Functional Requirements	          Priority (MoSCoW)
+
 Performance	
-1. Needs to work on a desktop.	M
-2. Needs to work on windows and Mac. M
-3. Code needs to be efficient. M
-4. File sizes needs to be acceptable limits. M
-5. Needs to work mobile.	W
+1.      Needs to work on a desktop.	                M
+2.	Needs to work on windows and Mac.	        M
+3.	Code needs to be efficient.                     M
+4.	File sizes needs to be acceptable limits.       M
+5.	Needs to work mobile.	                        W
 	
 Design	
-1. Mixture of 2D and 3D cartoonish art style. 	M
-2. Targeted for people within the retail industry. M	
+1.	Mixture of 2D and 3D cartoonish art style. 	M
+2.	Targeted for people within the retail industry.	M	
 	
 Quality	
-1.	Can serve multiple clients simultaneously. M
-2.	Needs to work with Oculus. W
-3.	Should support colour blindness. C
+1.	Can serve multiple clients simultaneously.	M
+2.	Needs to work with Oculus.	                W
+3.	Should support colour blindness.	        C
 Etc.	
 

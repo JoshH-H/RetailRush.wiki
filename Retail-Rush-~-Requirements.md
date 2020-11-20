@@ -10,7 +10,7 @@ Please list below your functional and non-functional requirements. You must also
 3.	The user will be able to open settings and information.                                  M 
 4.	The user will be able to quit the game.                                                  M
 5.	The user will be able to pause and return the game.                                      M
-6.	The user will be able to quit and return to main menu.                                   M
+6.	The user will be able to stop and return to main menu.                                   M
 7.	The is not able to move their character.                                                 M
 8.	Customers will approach player and launch dialogue.                                      M  
 9.	Player will be able to choose their answer from given options.                           M
@@ -49,7 +49,7 @@ External Interface
 Non-Functional Requirements	          Priority (MoSCoW)
 
 Performance	
-1.      Needs to work on a desktop.	                M
+1.      Needs to work on a desktop.                     M
 2.	Needs to work on windows and Mac.	        M
 3.	Code needs to be efficient.                     M
 4.	File sizes needs to be acceptable limits.       M

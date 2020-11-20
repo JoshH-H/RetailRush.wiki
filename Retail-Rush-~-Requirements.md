@@ -27,18 +27,18 @@ Security
 	
 User Interface	
 1.	Main menu must show options to Quit, Start, Settings and info clearly. M
-2.	Settings will give option to mute and choose difficulty.               C
+2.	User will be able to mute and choose difficulty.                       C
 3.	User must be able to see the game title clearly (Logo).	               M
-4.	Game window needs to have stop and pause buttons.                      M
+4.	Game window needs to have clear stop and pause buttons.                M
 5.	Game needs to display “clock” clearly (Shift ends 17:00).              M
 6.	Customer’s dialogue needs to be clear easy to read.                    M
 7.	User is able to click to choose their answer.                          M
 8.	When mouse hovered over an answer the box will transform to indicate   M
         that the user can click it.
 9.	Count down timer is visible for the player.	                       M
-10.	When “wrong” or “right” answer chosen customers expression will        M
-        indicate this.	
-13.	Game level completed window with progression details.                  M
+10.	User should be able to see if the answer is been right or wrong        M
+        from the customers reaction.
+13.	User should be able to see their progression on completion window.    M
 14.	Completion screen will have option to continue or back to main menu.   M	
 15.	Typography and colours must make the game clear and easy to read.      M
 16.	Colours will be matched over all scenes.                               M	

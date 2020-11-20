@@ -29,7 +29,7 @@ User Interface
 1.	Main menu must show options to Quit, Start, Settings and info clearly. M
 2.	User will be able to mute and choose difficulty.                       C
 3.	User must be able to see the game title clearly (Logo).	               M
-4.	Game window needs to have clear stop and pause buttons.                M
+4.	Stop and pause options must be clearly placed during the game.                M
 5.	Game needs to display “clock” clearly (Shift ends 17:00).              M
 6.	Customer’s dialogue needs to be clear easy to read.                    M
 7.	User is able to click to choose their answer.                          M

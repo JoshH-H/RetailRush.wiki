@@ -33,8 +33,7 @@ User Interface
 5.	Game needs to display “clock” clearly (Shift ends 17:00).              M
 6.	Customer’s dialogue needs to be clear easy to read.                    M
 7.	User is able to click to choose their answer.                          M
-8.	When mouse hovered over an answer the box will transform to indicate   M
-        that the user can click it.
+8.	When mouse hovered over an answer the box will transform to indicate that the user can click it. M
 9.	Count down timer is visible for the player.	                       M
 10.	User should be able to see if the answer is been right or wrong from the customers reaction. M
 13.	User should be able to see their progression on completion window.    M

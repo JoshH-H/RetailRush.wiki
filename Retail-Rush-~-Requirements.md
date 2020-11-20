@@ -36,8 +36,7 @@ User Interface
 8.	When mouse hovered over an answer the box will transform to indicate   M
         that the user can click it.
 9.	Count down timer is visible for the player.	                       M
-10.	User should be able to see if the answer is been right or wrong        M
-        from the customers reaction.
+10.	User should be able to see if the answer is been right or wrong from the customers reaction. M
 13.	User should be able to see their progression on completion window.    M
 14.	Completion screen will have option to continue or back to main menu.   M	
 15.	Typography and colours must make the game clear and easy to read.      M

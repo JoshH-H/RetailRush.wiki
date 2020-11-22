@@ -9,9 +9,9 @@ Please find below our high fidelity prototype of Retail Rush utilising Marvel to
 ## Prototyping - Design process
 
 ![placement](https://user-images.githubusercontent.com/58009594/99890010-c5a81700-2c52-11eb-96c6-ad0fcc29b138.jpg)<br>
-Initial sketch build design By Leena Jarvenpaa<br>
+Initial sketch of build design By Leena Jarvenpaa<br>
 ![Shop Sketch](https://user-images.githubusercontent.com/58009594/99890003-c3de5380-2c52-11eb-94db-bf605b75df8d.jpg)<br>
-Initial sketch camera view by Leena Jarvenpaa<br>
+Initial sketch of camera view by Leena Jarvenpaa<br>
 ![character art](https://user-images.githubusercontent.com/58009594/99889957-2d119700-2c52-11eb-8b2b-ec84e2fc99cb.jpeg)<br>
 Initial 3D character design By Anne Tsjornaja<br>
 ![Clothes1](https://user-images.githubusercontent.com/58009594/99890005-c476ea00-2c52-11eb-9b4e-31d4f42ec5aa.png)<br>

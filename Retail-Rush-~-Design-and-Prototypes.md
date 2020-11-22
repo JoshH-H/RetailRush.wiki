@@ -29,6 +29,7 @@ Customer arrives and asks a question. Player is given time to read the question.
 Players answer options appear. Count down will start at this point. Created By Anne Tsjornaja<br>
 ![happy](https://user-images.githubusercontent.com/58009594/99890008-c50f8080-2c52-11eb-9fb1-561e3807cedf.jpg) <br>
 Player displays emotions clearly regarding if players answer is been correct or wrong. Created By Anne Tsjornaja<br>
+![leavegame](https://user-images.githubusercontent.com/58009594/99890178-7f53b780-2c54-11eb-99fa-9ec8e4c8b925.jpg)
 Version 1: Stop and pause menus. Created By Anne Tsjornaja<br>
 ![progress_2](https://user-images.githubusercontent.com/58009594/99890011-c5a81700-2c52-11eb-8036-e52754ef10c3.jpg) <br>
 Progress window created By Anne Tsjornaja<br>

@@ -33,7 +33,6 @@ Player displays emotions clearly regarding if players answer is been correct or 
 Version 1: Stop and pause menus. Created By Anne Tsjornaja<br>
 ![progress_bad_outcomeupdated](https://user-images.githubusercontent.com/58009594/99991909-893cfe00-2dad-11eb-8b78-bef2dfa90d3b.jpg)
 ![progress_updated](https://user-images.githubusercontent.com/58009594/99991911-893cfe00-2dad-11eb-9d33-ae9ecd74d55b.jpg)
-![progress_updated](https://user-images.githubusercontent.com/58009594/99991911-893cfe00-2dad-11eb-9d33-ae9ecd74d55b.jpg)
 Progress windows created By Anne Tsjornaja and Leena Jarvenpaa<br>
 
 ### Example of a customer journey

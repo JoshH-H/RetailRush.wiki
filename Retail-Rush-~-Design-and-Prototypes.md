@@ -37,4 +37,4 @@ Progress windows created By Anne Tsjornaja and Leena Jarvenpaa<br>
 
 ### Example of a customer journey
 Created by Leena Jarvenpaa
-![refund scheme](https://user-images.githubusercontent.com/58009594/99991900-86daa400-2dad-11eb-8d5b-8539428297ba.jpg)
+![refund scheme](https://user-images.githubusercontent.com/58009594/100002840-0d4ab200-2dbd-11eb-9984-19908f86c26c.jpg)

@@ -2,9 +2,9 @@
 
 Here, you will find information and insight into the game's development!
 
-Content:
+# Content:
 
-1. Planning
-2. Deisgn
-3. Meeting minutes
-4. Scrum
+### 1. Planning
+### 2. Deisgn
+### 3. Meeting minutes
+### 4. Scrum

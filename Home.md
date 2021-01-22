@@ -5,6 +5,6 @@ Here, you will find information and insight into the game's development!
 # Content:
 
 ### 1. Planning
-### 2. Deisgn
+### 2. Design
 ### 3. Meeting minutes
 ### 4. Scrum

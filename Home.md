@@ -6,8 +6,10 @@ Here, you will find information and insight into the game's development!
 
 ### 1. Planning
 ### 2. Creation process
-2.1 Art <br/>
-2.2 Programming
+2.1. Art <br/>
+2.2. Programming
 ### 3. Demo and Presentation
 ### 4. Scrum
 ### 5. Meeting minutes
+5.1. Term 1
+5.2. Term 2

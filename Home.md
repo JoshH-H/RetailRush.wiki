@@ -11,5 +11,5 @@ Here, you will find information and insight into the game's development!
 ### 3. Demo and Presentation
 ### 4. Scrum
 ### 5. Meeting minutes
-5.1. Term 1
+5.1. Term 1<br/>
 5.2. Term 2

@@ -8,6 +8,7 @@ Here, you will find information and insight into the game's development!
 ### 2. Creation process
 2.1. Art <br/>
 2.2. Programming
+2.2. Beta Version 
 ### 3. Presentation
 ### 4. Scrum
 ### 5. Meeting minutes
